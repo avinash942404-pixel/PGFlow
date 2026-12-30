@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">PGFlow</string>
+    <string name="property_name">Laxmi Nagar PG</string>
+    <string name="property_location">Laxmi Nagar PG • Delhi</string>
+    <string name="dashboard_subtitle">December 2026 summary</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_rooms">Rooms</string>
+    <string name="nav_tenants">Tenants</string>
+    <string name="nav_billing">Billing</string>
+    <string name="nav_complaints">Issues</string>
+    <string name="action_add_tenant">Add Tenant</string>
+    <string name="action_add_room">Add Room</string>
+    <string name="action_add_complaint">Log Issue</string>
+    <string name="action_send_whatsapp">WhatsApp</string>
+    <string name="action_call">Call</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_vacate">Vacate Bed</string>
+    <string name="action_delete">Delete</string>
+    <string name="cd_hero_banner">Modern sunlit Laxmi Nagar PG building</string>
+    <string name="cd_whatsapp_reminder">Send WhatsApp rent reminder</string>
+    <string name="cd_call_tenant">Call tenant</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_delete_complaint">Delete complaint</string>
+    <string name="error_no_app_whatsapp">WhatsApp or browser not available on this device.</string>
+    <string name="error_no_app_dialer">Phone dialer not available on this device.</string>
+</resources>

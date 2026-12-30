@@ -1,0 +1,6 @@
+{
+  "name": "PGFlow",
+  "description": "Manage PG rooms, beds, tenants, monthly rent & electricity billing with WhatsApp reminders, and maintenance complaints.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
